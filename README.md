@@ -19,9 +19,9 @@
 
 ## 📝 Blog posts
 <!-- BLOG-POST-LIST:START -->
+- [프론트엔드 개발자가 알아야 할 테스트 종류 정리 &lpar;단위/통합/E2E&rpar;](https://younggil2.github.io/it/2026-12-03-frontend-testing-types/)
 - [[용인] 별아래캠핑장 + 운배마루 참숯가마 다녀온 후기&lpar;애견 동반&rpar;](https://younggil2.github.io/hobby/2026-10-12-camping/)
 - [HSK 1급 단어 150 모음](https://younggil2.github.io/chinese/2026-09-29-hsk1-vocab-150/)
 - [SQLD 합격 후기: 노랭이책 + 강의로 2주 만에 준비하기](https://younggil2.github.io/it/2026-09-07-sqld/)
 - [Next.js fetch — 기본 fetch가 어떻게 확장되었나](https://younggil2.github.io/javascript/2026-07-07-nextjs-fetch/)
-- [Jekyll 블로그에 Hydejack 테마 적용하기: 나만의 블로그 꾸미기](https://younggil2.github.io/it/2026-06-05-jekyll-hydejack-theme/)
 <!-- BLOG-POST-LIST:END -->
